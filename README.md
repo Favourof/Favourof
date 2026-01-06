@@ -46,21 +46,10 @@ I'm a Software Engineer who loves solving problems with clean, maintainable code
 
 ---
 
-## 📈 GitHub Stats & Highlights
-
-Below are live GitHub stats for my profile — they update automatically when viewed on GitHub.
-
-- Top languages  
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Favourof&layout=compact)
-
-- Overall stats  
-  ![Stats](https://github-readme-stats.vercel.app/api?username=Favourof&show_icons=true)
-
-- Contribution streak  
-  ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Favourof)
-
-- Profile trophies  
-  ![Trophies](https://github-profile-trophy.vercel.app/?username=Favourof&theme=dark)
+## 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Favourof&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Favourof&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Favourof&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
